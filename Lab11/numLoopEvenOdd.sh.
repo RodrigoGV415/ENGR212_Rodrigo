@@ -1,0 +1,25 @@
+#!/bin/bash
+
+#################
+# Author:Rodrigo Galindo 
+# Date:Dic/18/2026
+# Description:Checking odd and even numbers in a loop
+#################
+
+# Prompt the user for an integer between 0 and 100
+echo "Enter a value between 0 and 100:"
+read userInt
+
+echo "Numbers from 1 to $userInt:"
+
+# Loop from 1 to userInt and check if each number is even or odd
+for i in $(seq 1 $userInt)
+do
+echo "$i"
+    if [[ $((i % 2)) -eq 0 ]]
+    then
+        echo "even"
+    else
+        echo "odd"
+    fi
+done
